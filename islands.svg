@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="220" viewBox="0 0 1080 220">
+  <title>Evening in the archipelago</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#494979"/><stop offset=".46" stop-color="#cc8091"/><stop offset=".76" stop-color="#ffbf88"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#f5a886"/><stop offset=".32" stop-color="#b27e93"/><stop offset="1" stop-color="#404975"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffdf95"/><stop offset="1" stop-color="#ffac73" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1080" height="220" rx="16"/></clipPath>
+    <path id="bird" d="M0 0q7 0 10 6 2-7 10-9" fill="none" stroke="#363552" stroke-width="2" stroke-linecap="round"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .boat { animation: sail 5s ease-in-out both }
+      .flock { animation: soar 5s ease-in-out both }
+      .light { animation: shimmer 1.25s ease-in-out 4 alternate }
+      .ripples { animation: shimmer 1.25s ease-in-out 4 alternate-reverse }
+    }
+    @keyframes sail {
+      from { transform: translate(-54px,0) }
+      25% { transform: translate(-42px,-2px) }
+      50% { transform: translate(-24px,1px) }
+      75% { transform: translate(-7px,-2px) }
+    }
+    @keyframes soar { from { transform: translate(-98px,23px) } }
+    @keyframes shimmer { to { opacity: .42; transform: translateX(7px) } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="220" fill="url(#sky)"/>
+    <ellipse cx="675" cy="135" rx="290" ry="175" fill="url(#glow)"/>
+    <circle cx="675" cy="129" r="49" fill="#fff0bc"/>
+    <path fill="#ffdfb6" opacity=".45" d="M28 81l182-4 75 4zM378 107l106-5 65 5zM737 87l95-4 130 4zM575 120l60-3 39 3z"/>
+    <path fill="#a66c83" d="M0 151L98 99l117 34 78-16 113 29 62-11 49 9 48-8 64 16 107-5 90-30 107 20 147-42v74H0Z"/>
+    <path fill="#64557b" d="M0 100l80-26 55 14 42-7 40 14 38-6 54-32 19 1 35 24 29 12 42 24 85 27 61 9H0ZM705 155l88-21 67-34 31-6 55-37 19 2 49 31 66 3v67Z"/>
+    <path fill="#494569" d="M0 111l95-14 58 17 47-3 52 21 92 10 46 14H0ZM790 158l88-18 57-28 43-5 53-24 49 9v69Z"/>
+    <rect y="154" width="1080" height="66" fill="url(#sea)"/>
+    <g fill="none" stroke="#ffe6ad" stroke-linecap="round">
+      <path class="light" stroke-width="3" d="M628 157h92m-76 6h48m6 0h10m-86 8h64m-35 9h52m-30 11h19m-46 13h31"/>
+      <path class="ripples" stroke-width="2" d="M652 160h54m-74 7h33m10 0h52m-67 8h46m-75 10h41m11 0h12m-41 11h30m-16 16h23"/>
+    </g>
+    <path fill="#323756" d="M0 86l61 14 44 26 65 7 44 18 118 12H0ZM1080 99l-52 7-48 25-38 5-53 23-76 8h267Z"/>
+    <path fill="#222c49" d="M0 136l61 6 30 17 78 12 72 25 108 24H0ZM1080 147l-67 15-32 18-77 12-89 28h265Z"/>
+    <g class="flock">
+      <use href="#bird" x="472" y="62"/>
+      <use href="#bird" transform="translate(510 43) scale(.78)"/>
+      <use href="#bird" transform="translate(535 64) scale(.55)"/>
+    </g>
+    <g class="boat">
+      <path fill="#ffdfab" d="M448 172q17-21 25-53v53Z"/>
+      <path fill="#fff4cf" d="M476 125l24 47h-24Z"/>
+      <path fill="#252b48" d="M439 175h69l-12 7h-47Z"/>
+      <path fill="#2e3353" opacity=".48" d="M451 185h48l-9 3h-32Zm13 6h22l-6 3h-13Z"/>
+    </g>
+  </g>
+</svg>

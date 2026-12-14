@@ -1,3 +1,5 @@
+![A sailboat glides past volcanic islands at sunset.](./islands.svg)
+
 # Hi, I’m Agung.
 
 I’m a software engineer based in Indonesia. I build web apps and internal tools, with a focus on payments and automation.
