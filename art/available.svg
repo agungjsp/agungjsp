@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="24" viewBox="0 0 176 24" font-family="Arial,sans-serif">
+<style>@media(prefers-color-scheme:dark){text{fill:#c9c3dd}}@media(prefers-reduced-motion:no-preference){circle:first-of-type{animation:pulse 1.6s ease-in-out infinite alternate}@keyframes pulse{to{opacity:.06}}}</style>
+<circle cx="10" cy="12" r="9" fill="#39b887" opacity=".24"/><circle cx="10" cy="12" r="4" fill="#26ad79"/><text x="25" y="17" fill="#74718a" font-size="14" font-weight="600">Open to collaboration</text>
+</svg>

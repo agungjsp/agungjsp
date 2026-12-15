@@ -15,10 +15,10 @@
   </defs>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .boat { animation: sail 5s ease-in-out both }
-      .flock { animation: soar 5s ease-in-out both }
-      .light { animation: shimmer 1.25s ease-in-out 4 alternate }
-      .ripples { animation: shimmer 1.25s ease-in-out 4 alternate-reverse }
+      .boat { animation: sail 12s ease-in-out infinite alternate }
+      .flock { animation: soar 18s ease-in-out infinite alternate }
+      .light { animation: shimmer 1.25s ease-in-out infinite alternate }
+      .ripples { animation: shimmer 1.25s ease-in-out infinite alternate-reverse }
     }
     @keyframes sail {
       from { transform: translate(-54px,0) }

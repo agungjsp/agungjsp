@@ -1,17 +1,47 @@
-![A sailboat glides past volcanic islands at sunset.](./islands.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./art/moon.svg">
+  <img width="100%" src="./islands.svg" alt="A sailboat passing volcanic islands in Indonesia">
+</picture>
 
 # Hi, I’m Agung.
 
-I’m a software engineer based in Indonesia. I build web apps and internal tools, with a focus on payments and automation.
+![Agung’s signature](./art/signature.svg)
+
+Software engineer based in Indonesia 🇮🇩
+
+[![Open to collaboration](./art/available.svg)](https://www.linkedin.com/in/jsp-agung/)
+
+[![LinkedIn](./art/linkedin.svg)](https://www.linkedin.com/in/jsp-agung/)
+[![X](./art/x.svg)](https://twitter.com/gungjayyy/)
+[![Instagram](./art/instagram.svg)](https://www.instagram.com/gungjayyy/)
+[![DEV](./art/dev.svg)](https://dev.to/agungjsp)
+[![Work GitHub](./art/work.svg)](https://github.com/ajp-ic-sg)
+
+![](./art/divider.svg)
+
+### About me
+
+I build web apps and internal tools for payments and automation. My side projects take me from studying Arabic word patterns to turning podcast recordings into text.
 
 ### Selected projects
 
-**[Sharaf Learning](https://github.com/agungjsp/sharaf-learning)** explores how Arabic words change form through lessons and practice questions. You can pick up where you left off, with progress saved in your browser.
+[![Sharaf Learning — Practice Arabic word forms and pick up where you left off.](./art/sharaf.svg)](https://github.com/agungjsp/sharaf-learning)
+[![VoxScribe — Turn recordings into editable transcripts in Raycast.](./art/vox.svg)](https://github.com/agungjsp/voxscribe)
 
-**[VoxScribe](https://github.com/agungjsp/voxscribe)** turns voice recordings and podcasts into editable transcripts in Raycast.
+### Tools I work with
 
----
+![TypeScript, React, Node.js, Python, PostgreSQL and Docker](./art/tools.svg)
 
-I’m open to collaborations. [Say hello on LinkedIn](https://www.linkedin.com/in/jsp-agung/).
+![](./art/divider.svg)
 
-[Work GitHub](https://github.com/ajp-ic-sg) · [DEV](https://dev.to/agungjsp) · [X](https://twitter.com/gungjayyy/) · [Instagram](https://www.instagram.com/gungjayyy/)
+### Contributions
+
+![A coral snake moving through my GitHub contributions over the past year](./art/snake.svg)
+
+### Latest writing
+
+<!-- writing -->
+- [Hacktoberfest 2020: My Progress and Contributions](https://dev.to/agungjsp/hacktoberfest-the-second-time-ml4) · 2020
+<!-- end -->
+
+![](./art/footer.svg)

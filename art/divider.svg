@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="14" viewBox="0 0 1080 14" font-family="Arial,sans-serif">
+<style>@media(prefers-reduced-motion:no-preference){path{animation:flow 9s linear infinite}@keyframes flow{from{transform:translateX(-150px)}to{transform:translateX(1080px)}}}</style>
+<linearGradient id="g"><stop stop-color="#7262a0"/><stop offset=".5" stop-color="#eb9088"/><stop offset="1" stop-color="#ffc182"/></linearGradient><rect y="6" width="1080" height="2" fill="url(#g)"/><path fill="#ffd8b9" d="M0 7l75-3 75 3-75 3Z"/>
+</svg>

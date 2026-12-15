@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="112" viewBox="0 0 340 112" font-family="Arial,sans-serif">
+
+<rect width="340" height="112" rx="14" fill="#353255"/>
+<circle cx="290" cy="53" r="32" fill="#51466e"/>
+<g stroke="#ffc69c" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M290 43q-9-6-19-4v25q9-2 19 4 10-6 19-4V39q-10-2-19 4v25M276 46l8 2m-8 5 8 2m12-7 8-2m-8 9 8-2"/></g>
+<text x="19" y="36" font-weight="bold" font-size="20" fill="#fff6ee">Sharaf Learning ↗</text>
+<text x="19" y="64" font-size="14" fill="#e6e1f4">Practice Arabic word forms<tspan x="19" dy="20">and save your progress.</tspan></text>
+</svg>

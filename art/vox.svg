@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="112" viewBox="0 0 340 112" font-family="Arial,sans-serif">
+
+<rect width="340" height="112" rx="14" fill="#262e50"/>
+<circle cx="290" cy="53" r="32" fill="#394668"/>
+<g stroke="#cabdff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M270 50v6m5-12v18m5-12v6m5-18v30m5-24v18m5-30v42m5-30v18m5-15v12m5-9v6"/></g>
+<text x="19" y="36" font-weight="bold" font-size="20" fill="#fff6ee">VoxScribe ↗</text>
+<text x="19" y="64" font-size="14" fill="#e6e1f4">Turn recordings into editable<tspan x="19" dy="20">transcripts in Raycast.</tspan></text>
+</svg>
