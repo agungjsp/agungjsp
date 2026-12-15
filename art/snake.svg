@@ -170,7 +170,7 @@ g{display:none;fill:#fa8756}
 <rect x="786" y="34" width="12" height="12" rx="3" class="l0"/>
 <rect x="802" y="34" width="12" height="12" rx="3" class="l0"/>
 <rect x="818" y="34" width="12" height="12" rx="3" class="l0"/>
-<rect x="834" y="34" width="12" height="12" rx="3" class="l0"/>
+<rect x="834" y="34" width="12" height="12" rx="3" class="l1" style="animation-delay:12640ms"/>
 <rect x="818" y="50" width="12" height="12" rx="3" class="l1" style="animation-delay:12800ms"/>
 <rect x="802" y="50" width="12" height="12" rx="3" class="l0"/>
 <rect x="786" y="50" width="12" height="12" rx="3" class="l0"/>
