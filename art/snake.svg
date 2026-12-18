@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 112" width="848" height="112">
-<title>Public contribution calendar, 2025-12-14 to 2026-12-17</title>
+<title>Public contribution calendar, 2025-12-14 to 2026-12-18</title>
 <style>
 svg{--empty:#edeaf3} @media(prefers-color-scheme:dark){svg{--empty:#28293e}}
 rect{fill:var(--tone)}.l0{fill:var(--empty)}.l1{--tone:#c2b3da}.l2{--tone:#9580bc}.l3{--tone:#705795}.l4{--tone:#503969}
@@ -277,6 +277,7 @@ g{display:none;fill:#fa8756}
 <rect x="802" y="66" width="12" height="12" rx="3" class="l0"/>
 <rect x="818" y="66" width="12" height="12" rx="3" class="l1" style="animation-delay:21040ms"/>
 <rect x="834" y="66" width="12" height="12" rx="3" class="l0"/>
+<rect x="834" y="82" width="12" height="12" rx="3" class="l0"/>
 <rect x="818" y="82" width="12" height="12" rx="3" class="l0"/>
 <rect x="802" y="82" width="12" height="12" rx="3" class="l0"/>
 <rect x="786" y="82" width="12" height="12" rx="3" class="l0"/>
