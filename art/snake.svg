@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 112" width="848" height="112">
-<title>Public contribution calendar, 2025-12-21 to 2026-12-25</title>
+<title>Public contribution calendar, 2025-12-21 to 2026-12-26</title>
 <style>
 svg{--empty:#edeaf3} @media(prefers-color-scheme:dark){svg{--empty:#28293e}}
 rect{fill:var(--tone)}.l0{fill:var(--empty)}.l1{--tone:#c2b3da}.l2{--tone:#9580bc}.l3{--tone:#705795}.l4{--tone:#503969}
@@ -382,5 +382,6 @@ g{display:none;fill:#fa8756}
 <rect x="786" y="98" width="12" height="12" rx="3" class="l0"/>
 <rect x="802" y="98" width="12" height="12" rx="3" class="l1" style="animation-delay:29440ms"/>
 <rect x="818" y="98" width="12" height="12" rx="3" class="l1" style="animation-delay:29520ms"/>
+<rect x="834" y="98" width="12" height="12" rx="3" class="l1" style="animation-delay:29600ms"/>
 <g><circle r="3.96" style="animation-delay:640ms" opacity="0.56"/><circle r="4.34" style="animation-delay:560ms" opacity="0.615"/><circle r="4.72" style="animation-delay:480ms" opacity="0.6699999999999999"/><circle r="5.1" style="animation-delay:400ms" opacity="0.725"/><circle r="5.48" style="animation-delay:320ms" opacity="0.78"/><circle r="5.859999999999999" style="animation-delay:240ms" opacity="0.835"/><circle r="6.24" style="animation-delay:160ms" opacity="0.89"/><circle r="6.62" style="animation-delay:80ms" opacity="0.945"/><circle r="7" style="animation-delay:0ms" opacity="1"/><circle r="1.6" cy="-2" fill="#392b54"/><circle r="1.6" cy="2" fill="#392b54"/></g>
 </svg>
